@@ -63,6 +63,15 @@ Comments: Changes color or animates slightly when pressed.
 
 ---
 
+### **Goal Button**  
+Name: Goal_Button  
+Description: Special button that indicates the completion of a level.  
+Type: 3D Model  
+Format: FBX / GLTF  
+Comments: A different color from regular buttons. Changes color or animates slightly when pressed.  
+
+---
+
 ### **Walls**  
 Name: Wall  
 Description: Structures attached to platforms to restrict player movement and define maze boundaries.  
@@ -83,8 +92,8 @@ Comments: Used to gate progress and reveal new areas.
 
 ### **Spring**  
 Name: Spring  
-Description: An object that springs the user in a direction. Can trigger the level completion sequence.  
-Type: 3D Model (Animated)
+Description: An object that propels the user in a direction.  
+Type: 3D Model (Animated)  
 Format: FBX / GLTF  
 Comments: Shows spring unwinding and rewinding in its animation sequence.  
 
