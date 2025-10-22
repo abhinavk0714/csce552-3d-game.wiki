@@ -1,5 +1,14 @@
 Art List
 * Visual Assets
-  * 1
+  * Ball
+  * Frog Rig
+  * Platforms
+    * Biaxial
+    * Uniaxial
+    * static
+  * Spinning Coin
+  * Button (Pressed & Unpressed states)
+  * Walls
+  * Barriers
 * Audio Assets
   * 2
