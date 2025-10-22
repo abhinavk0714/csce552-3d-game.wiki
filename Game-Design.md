@@ -5,5 +5,5 @@ Game Design
 * Gameplay Features & Mechanics:
   * The player can interact with the game by using the arrow keys to tilt the platform along two axes (pitch and roll). The frog character will then respond to gravity to build up momentum. Movement will be stopped if the path is obstructed by a wall or barrier. Some platforms may restrict the max rotation angle the player can apply or restrict the rotation to just one axis or even have one set orientation the player cannot control. This will be denoted by the platforms' color/texture. The game will be restricted to an isometric view with regards to each of the rectangular platforms and that camera will pan to follow the player's relative position.
   * The player will win by reaching and pressing a goal button at the end of a level, causing a transition to the next until all levels are completed. There may be certain levels that require a certain amount of coins to be collected throughout the level for the final button to become interactable. The player may lose by failing to reach the goal within the allotted time limit or via a platforming mistake which causes them to fall to a death barrier.
-  * Interfaces and Menus
+  * The game will include a start menu featuring options to begin or close the game, access previous scores or go to a sub-menu for level select or options.
 
