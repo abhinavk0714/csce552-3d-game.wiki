@@ -10,5 +10,13 @@ Art List
   * Button (Pressed & Unpressed states)
   * Walls
   * Barriers
+  * Skybox
+  * Button Panels For Menu
 * Audio Assets
-  * 2
+  * Roll Sfx
+  * Plonk Loud Sfx (for high speed collisions with solid objects)
+  * Plonk Quiet Sfx (for low speed collisions with solid objects)
+  * Coin Collect Sfx
+  * Button Press Sfx
+  * Menu Theme
+  * Ambient Level Theme
