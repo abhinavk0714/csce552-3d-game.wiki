@@ -1,9 +1,72 @@
-Game Design
-* Overview:
-  * AroQuest: Fragments of the sky is a puzzle platformer featuring the return of our favorite frolicking frog Aro! Help guide it along a new path that turns the river's familiar environment on its head. This time, instead of the water current, you'll be guiding gravity to traverse see-saw-like platforms, mazes and fling Aro around. Be sure to get a good handle on your momentum.
-  * The clearest parallel to this game is Super Monkey Ball in how the player is given control of not Aro itself but the platforms supporting it. Players can tilt them back and forth and gravity will be what actually moves the character. You'll have to navigate Marble-Madness-esk a series of platforms and launch the frog between them, potentially even scaling upwards. Be on the lookout for references to Pinball, Pachinko and the like
-* Gameplay Features & Mechanics:
-  * The player can interact with the game by using the arrow keys to tilt the platform along two axes (pitch and roll). The frog character will then respond to gravity to build up momentum. Movement will be stopped if the path is obstructed by a wall or barrier. Some platforms may restrict the max rotation angle the player can apply or restrict the rotation to just one axis or even have one set orientation the player cannot control. This will be denoted by the platforms' color/texture. The game will be restricted to an isometric view with regards to each of the rectangular platforms and that camera will pan to follow the player's relative position.
-  * The player will win by reaching and pressing a goal button at the end of a level, causing a transition to the next until all levels are completed. There may be certain levels that require a certain amount of coins to be collected throughout the level for the final button to become interactable. The player may lose by failing to reach the goal within the allotted time limit or via a platforming mistake which causes them to fall to a death barrier.
-  * The game will include a start menu featuring options to begin or close the game, access previous scores or go to a sub-menu for level select or options.
+## Overview
+AroQuest: Fragments of the Sky is a puzzle platformer featuring the return of our favorite frolicking frog, Aro! Help guide it along a new path that turns the river's familiar environment on its head.  
+This time, instead of the water current, you'll be guiding gravity to traverse see-saw-like platforms, mazes, and fling Aro around. Be sure to get a good handle on your momentum.
+
+The clearest parallel to this game is **Super Monkey Ball** in how the player is given control of not Aro itself, but the **platforms supporting it**. Players can tilt them back and forth, and gravity will be what actually moves the character.  
+You'll have to navigate **Marble Madness**-style platforms and launch the frog between them, potentially even scaling upwards.  
+Be on the lookout for references to **Pinball**, **Pachinko**, and similar arcade-style games.
+
+---
+
+## Overall Game Concepts
+- **Formal Elements**:
+  - Players: Single Player  
+  - Objectives:  
+  - Rules:  
+  - Resources:  
+  - Conflict:  
+  - Boundaries:  
+  - Outcome:  
+
+- **Dramatic Elements**:
+  - Challenge:  
+  - Premise:  
+  - Character:  
+  - Story:  
+  - Theme:  
+
+---
+
+## Game Genre and Related Games
+- **Genre**: 3D Puzzle Platformer  
+
+- **Inspirations / Related Games**:
+  - **Super Monkey Ball** – Both games rely on controlling the environment rather than the character itself, emphasizing balance, physics, and momentum.  
+  - **Marble Madness** – Inspired by its tilt-based movement, isometric view, and obstacle-based puzzle design.  
+  - **Pinball / Pachinko** – Certain mechanics and level designs mimic their momentum-based gameplay.  
+
+---
+
+## Gameplay Features and Mechanics
+
+- **Interactions & Rules**:
+  - Player Interactions:  
+    - The player uses the arrow keys to **tilt the platform** along two axes (pitch and roll).  
+    - Aro will move automatically in response to gravity as the platform tilts.  
+    - The player cannot directly move Aro — only control the environment.  
+  - Limitations:  
+    - Movement stops when the path is blocked by a wall or barrier.  
+    - Some platforms restrict tilt to **one axis** (Uniaxial) or are **static**.  
+    - Certain levels may limit rotation angle or control freedom.  
+    - The game camera maintains an **isometric perspective**, panning to follow the action.  
+
+---
+
+- **Objectives, Conflict, and Outcome**:
+  - Winning Condition:  
+    - Reach and press the **Goal Button** at the end of the level.  
+    - Some levels may require collecting a minimum number of **coins** to activate the Goal Button.  
+  - Losing Condition:  
+    - Running out of time.  
+    - Falling off a platform into a **death barrier**.  
+
+---
+
+- **Menus and Interfaces**:
+  - Main Menu:  
+    - Options include **Play**, **Level Select**, **Options**, and **Quit**.  
+  - HUD:  
+    - Displays timer, number of collected coins, and current level.  
+  - Pause Menu:  
+    - Accessible during gameplay; includes **Resume**, **Restart**, **Settings**, and **Quit to Main Menu**.  
 
