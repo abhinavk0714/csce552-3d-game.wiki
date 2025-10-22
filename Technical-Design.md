@@ -6,6 +6,7 @@
 ---
 
 ## Scene State Diagram
+<img width="1013" height="349" alt="3dgame-scene-diagram" src="https://github.com/user-attachments/assets/6771fedc-12ed-4cdf-9d56-5576c02471e4" />
 
 
 ---
