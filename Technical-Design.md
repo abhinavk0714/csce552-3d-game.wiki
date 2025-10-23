@@ -339,6 +339,9 @@ No (custom script).
 **Comments**  
 Used to introduce momentum-based puzzle challenges and vertical navigation. Can trigger a sound or animation when activated.  
 
+<img width="463" height="589" alt="Screen Shot 2025-10-22 at 11 45 15 PM" src="https://github.com/user-attachments/assets/6bb41ca0-db19-4619-87d5-ca37b67102fe" />
+
+
 ---
 
 ### **PauseGame**  
