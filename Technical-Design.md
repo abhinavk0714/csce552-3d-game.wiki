@@ -253,6 +253,9 @@ No (custom script).
 **Comments**  
 Core mechanic linking user input to Aro’s motion.  
 
+<img width="856" height="529" alt="Screen Shot 2025-10-22 at 10 52 59 PM" src="https://github.com/user-attachments/assets/c4857d2e-61e4-4ff3-b51d-03835dc86627" />
+
+
 ---
 
 ### **PlatformController (Biaxial / Uniaxial)**  
