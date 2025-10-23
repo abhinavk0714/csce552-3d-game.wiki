@@ -31,8 +31,15 @@ Be on the lookout for references to **Pinball**, **Pachinko**, and similar arcad
 - **Genre**: 3D Puzzle Platformer  
 
 - **Inspirations / Related Games**:
-  - **Super Monkey Ball** – Both games rely on controlling the environment rather than the character itself, emphasizing balance, physics, and momentum.  
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/11e1a72f-9ea5-472c-b57b-e2db72c378e8" />
+
+  - **Super Monkey Ball** – Both games rely on controlling the environment rather than the character itself, emphasizing balance, physics, and momentum.
+<img width="336" height="240" alt="image" src="https://github.com/user-attachments/assets/e558dc67-0dba-45c8-b3c2-e9271ab4d191" />
+  
   - **Marble Madness** – Inspired by its tilt-based movement, isometric view, and obstacle-based puzzle design.  
+<img width="450" height="812" alt="image" src="https://github.com/user-attachments/assets/f9e691b5-b74d-40e4-8ec9-279676222527" />
+<img width="570" height="760" alt="image" src="https://github.com/user-attachments/assets/dd0a15e0-4090-4471-a4c9-a87caf7b1402" />
+
   - **Pinball / Pachinko** – Certain mechanics and level designs mimic their momentum-based gameplay.  
 
 ---
