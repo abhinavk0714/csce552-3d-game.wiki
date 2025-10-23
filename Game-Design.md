@@ -70,10 +70,19 @@ Be on the lookout for references to **Pinball**, **Pachinko**, and similar arcad
 ---
 
 - **Menus and Interfaces**:
+<img width="960" height="720" alt="Untitled drawing (2)" src="https://github.com/user-attachments/assets/50e2aad0-1a3d-44c8-a1c4-45effe9b36c3" />
+
   - Main Menu:  
     - Options include **Play**, **Level Select**, **Options**, and **Quit**.  
+
+<img width="960" height="720" alt="Untitled drawing (4)" src="https://github.com/user-attachments/assets/6039efeb-c5de-4b2a-a581-514e8eeaa4a5" />
+
   - HUD:  
     - Displays timer, number of collected coins, and current level.  
+
+<img width="960" height="720" alt="Untitled drawing (3)" src="https://github.com/user-attachments/assets/62e99368-cb21-4c2c-b672-52921e7dc9a6" />
+
   - Pause Menu:  
     - Accessible during gameplay; includes **Resume**, **Restart**, **Settings**, and **Quit to Main Menu**.  
+
 
