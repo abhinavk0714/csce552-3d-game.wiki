@@ -339,3 +339,21 @@ No (custom script).
 **Comments**  
 Used to introduce momentum-based puzzle challenges and vertical navigation. Can trigger a sound or animation when activated.  
 
+---
+
+### **PauseGame**  
+
+**Description**  
+Interacts with the Time Manager to control the game’s pause state. When the player pauses the game, the component sets the time scale to 0, effectively stopping the game loop. Unpausing resets the time scale to 1. It also enables or disables a GUI Pause Menu, allowing the player to either resume or return to the Main Menu.  
+
+**Requirements**  
+- GUI Label  
+- Canvas (for Pause Menu display)  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Coordinates with the Canvas and GUI Labels to display and manage the pause menu interface.  
+
+
