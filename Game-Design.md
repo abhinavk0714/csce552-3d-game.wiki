@@ -19,11 +19,11 @@ Be on the lookout for references to **Pinball**, **Pachinko**, and similar arcad
   - Outcome:  
 
 - **Dramatic Elements**:
-  - Challenge:  
-  - Premise:  
-  - Character:  
-  - Story:  
-  - Theme:  
+  - Challenge: The player shall navigate a series of sky platforms and maze-like obstacles in an effort to explore the sky city and determine the truth of frog homeland's plight.
+  - Premise: Aro the frog sees the continuation of its journey by exploring a series of mysterious sky islands in pursuit of the truth behind the river's pollution.
+  - Character: Aro: the River's Guardian
+  - Story: Following Aro's adventure downstream in search of a cause behind the pollution in the river, no culprit was found. Unwavering in its desire to see the currents cleansed, Aro turned sights towards the next logical place, tracing the water back across its cycle to the ultimate origin: the clouds.
+  - Theme: In following the path life has preset for us, we can often lose sight of the true problem at hand. Sometimes you just need to zoom out and see your challenges from a different perspective.
 
 ---
 
