@@ -11,12 +11,12 @@ Be on the lookout for references to **Pinball**, **Pachinko**, and similar arcad
 ## Overall Game Concepts
 - **Formal Elements**:
   - Players: Single Player  
-  - Objectives:  
-  - Rules:  
-  - Resources:  
-  - Conflict:  
-  - Boundaries:  
-  - Outcome:  
+  - Objectives: Reach the end of level and unlock the next stage by pressing a button at the end of levels array of platforms.
+  - Rules: Aro will do its best to remain stabilized. The player must help them only via interaction with platforms themselves. If the frog falls or the time limit is met, that section of the level must be restarted.
+  - Resources: The player character is given an orb to stand upon and its movement will be smoothly guided by the slope of the platform its placed upon.
+  - Conflict: Players must fight against gravity while flinging the character across precarious gaps and exploring mazes.
+  - Boundaries: Each level will be organized rather linearly and have barriers separating each section of a level. Outer edges will not have any barrier but should the player explore this area they would fall to a death barrier.
+  - Outcome: Eventually, the player shall reach the end of the final level and unlock all areas of the sky city, allowing clean water to flow back to the surface once again.
 
 - **Dramatic Elements**:
   - Challenge: The player shall navigate a series of sky platforms and maze-like obstacles in an effort to explore the sky city and determine the truth of frog homeland's plight.
