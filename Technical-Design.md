@@ -258,55 +258,6 @@ Core mechanic linking user input to Aro’s motion.
 
 ---
 
-### **PlatformController (Biaxial / Uniaxial)**  
-
-**Description**  
-Controls platform rotation based on allowed axes and applies forces accordingly.  
-
-**Requirements**  
-- PlayerController input  
-- Platform Game Object  
-
-**Provided by Engine**  
-No (custom script).  
-
-**Comments**  
-Restricts control as needed per platform type.  
-
----
-
-### **ButtonInteraction**  
-
-**Description**  
-Detects player contact with buttons and triggers linked actions (barrier toggle, coin reveal, etc.).  
-
-**Requirements**  
-- Collider (Trigger)  
-
-**Provided by Engine**  
-No (custom script).  
-
-**Comments**  
-Simple interaction logic for in-game triggers.  
-
----
-
-### **BarrierToggle**  
-
-**Description**  
-Listens for button signals and toggles barrier visibility and collision.  
-
-**Requirements**  
-- ButtonInteraction reference  
-
-**Provided by Engine**  
-No (custom script).  
-
-**Comments**  
-Manages barriers dynamically throughout levels.  
-
----
-
 ### **GoalTrigger**  
 
 **Description**  
@@ -360,5 +311,416 @@ No (custom script).
 Coordinates with the Canvas and GUI Labels to display and manage the pause menu interface.  
 
 <img width="626" height="409" alt="Screen Shot 2025-10-22 at 11 10 41 PM" src="https://github.com/user-attachments/assets/1d232c0f-4ec2-4d1e-ae40-4cc6d1fbe901" />
+
+---
+
+### **Transform**  
+(Provided)  
+
+**Description**  
+Contains position, rotation, and scale data for a Game Object. Used by virtually every object in the scene.  
+
+**Requirements**  
+n/a  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Fundamental engine component used for spatial data and hierarchical transforms.  
+
+---
+
+### **RigidBody3D**  
+(Provided)  
+
+**Description**  
+Provides physics-driven movement: mass, velocity, forces and impulses for 3D objects. Used for the rolling ball and physics-driven props.  
+
+**Requirements**  
+- Transform  
+- CollisionShape / Collider  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Useful for objects that react to physics (ball, movable debris).  
+
+---
+
+### **CollisionShape / Collider**  
+(Provided)  
+
+**Description**  
+Geometry used for collision detection (boxes, spheres, capsules, meshes). Works with physics bodies and triggers.  
+
+**Requirements**  
+- Transform  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Essential for detecting interactions like coin pickup, button press, barrier hits.  
+
+---
+
+### **MeshRenderer / MeshInstance**  
+(Provided)  
+
+**Description**  
+Renders 3D geometry (meshes) in the scene and holds material assignments.  
+
+**Requirements**  
+- Mesh asset  
+- Transform  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Used for all visible 3D models (platforms, walls, springs, coins).  
+
+---
+
+### **AnimationPlayer / Animator**  
+(Provided)  
+
+**Description**  
+Plays and blends animations for characters and objects (Aro’s rig, animated buttons, springs).  
+
+**Requirements**  
+- Animation clips  
+- Transform  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Used for Aro’s animations and small object animations (button press, spring bounce).  
+
+---
+
+### **Camera**  
+(Provided)  
+
+**Description**  
+Renders a view of the world; can be set to isometric perspective and follow player/platform.  
+
+**Requirements**  
+- Transform  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Will implement camera panning/follow and zoom behaviors.  
+
+---
+
+### **AudioSource / AudioStreamPlayer3D**  
+(Provided)  
+
+**Description**  
+Plays spatialized sound effects and music tied to scene objects.  
+
+**Requirements**  
+- Audio Clip / Stream  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Used for roll SFX, plonk SFX, button presses, ambient audio.  
+
+---
+
+### **AudioListener**  
+(Provided)  
+
+**Description**  
+Represents the audio receiving point (the “ear”) in the scene; combines audio sources into final output.  
+
+**Requirements**  
+n/a  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Typically attached to the main Camera or player object. Only one active per scene.  
+
+---
+
+### **Canvas / UIRoot**  
+(Provided)  
+
+**Description**  
+Root for 2D UI elements (HUD and menus). Hosts UI controls and layouts.  
+
+**Requirements**  
+- Camera or render target (depending on implementation)  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Contains the HUD (timer, coins, level), pause menu, and main menu elements.  
+
+---
+
+### **Control (GUI Label / Text)**  
+(Provided)  
+
+**Description**  
+Displays text in UI (timer, score, notifications).  
+
+**Requirements**  
+- Canvas  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Used for all textual displays in HUD and menus.  
+
+---
+
+### **Control (GUI Button / Clickable)**  
+(Provided)  
+
+**Description**  
+UI button that responds to pointer/click events and triggers actions.  
+
+**Requirements**  
+- OnClick callback  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Used in Menu, Pause, Settings, and in-game UI.  
+
+---
+
+### **Light**  
+(Provided)  
+
+**Description**  
+Scene lighting (Directional, Point, Spot) to illuminate 3D models and set mood.  
+
+**Requirements**  
+- Transform  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Used to enhance the “fragments of the sky” atmosphere and readability.  
+
+---
+
+### **ParticleSystem / VFXEmitter**  
+(Provided)  
+
+**Description**  
+Emits particle effects such as sparkles, dust, or coin glows for visual feedback.  
+
+**Requirements**  
+- Particle asset / emitter settings  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Useful for coin collect FX, goal activation glow, spring burst.  
+
+---
+
+### **PhysicsMaterial**  
+(Provided)  
+
+**Description**  
+Defines surface friction and bounciness for colliders.  
+
+**Requirements**  
+- Collider / PhysicsBody  
+
+**Provided by Engine**  
+Yes  
+
+**Comments**  
+Tune ball roll friction and bounce for different platforms.  
+
+---
+
+### **CameraFollow**  
+
+**Description**  
+Script to smoothly pan/zoom the camera to follow the ball and keep the playfield readable.  
+
+**Requirements**  
+- Camera  
+- Player (ball) Transform reference  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Handles clamping, smoothing, and isometric offset to maintain visibility.  
+
+---
+
+### **PlayerBallController**  
+
+**Description**  
+Monitors ball state and translates physics feedback into Aro’s animations (syncs rig to rolling movement). Also handles special interactions with springs and goal.  
+
+**Requirements**  
+- RigidBody3D (ball)  
+- AnimationPlayer (Aro)  
+- Collider  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Bridges physics and character visuals; may also expose API for temporary invulnerability after launch.  
+
+---
+
+### **PlatformController**  
+
+**Description**  
+Receives player input and applies rotation/constraints to platform transforms based on platform type (biaxial/uniaxial/static).  
+
+**Requirements**  
+- Transform  
+- Input system  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Includes max-angle limits, speed, and locked-axis logic per platform instance.  
+
+---
+
+### **ButtonInteraction**  
+
+**Description**  
+Detects ball overlap with buttons, sends signals to linked components (BarrierToggle, CoinReveal, Goal activation).  
+
+**Requirements**  
+- Collider (Trigger)  
+- Event system or callback references  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Simple, reusable trigger for level interactions.  
+
+---
+
+### **BarrierToggle**  
+
+**Description**  
+Listens for button signals and toggles barrier collision/visibility states.  
+
+**Requirements**  
+- Barrier Game Object reference  
+- ButtonInteraction events  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Used to gate level progression and create dynamic puzzles.  
+
+---
+
+### **CoinCollectible**  
+
+**Description**  
+Handles spinning coin behavior, collision detection, and HUD increment.  
+
+**Requirements**  
+- Collider (Trigger)  
+- HUD reference  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Destroys or deactivates after collection and triggers SFX/particles.  
+
+---
+
+### **GameManager**  
+
+**Description**  
+Central authority tracking level state, coin counts, timer, lives, and transitions (win/lose/next level).  
+
+**Requirements**  
+- References to HUD, Player, Level objects, AudioManager  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Single instance per run; persists data and coordinates scene transitions.  
+
+---
+
+### **AudioManager**  
+
+**Description**  
+Centralizes audio playback, volume control, and audio pooling for SFX and music.  
+
+**Requirements**  
+- AudioSource nodes or pooling system  
+- AudioClip assets  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Makes it easier to play sounds without scattering AudioSource nodes.  
+
+---
+
+### **UIManager**  
+
+**Description**  
+Manages HUD updates, menu toggles (pause/resume), and screen messages. Bridges GameManager <-> Canvas UI elements.  
+
+**Requirements**  
+- Canvas / UI controls references  
+- GameManager reference  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Handles localization hooks and UI transitions if needed.  
+
+---
+
+### **SaveLoadSystem**  
+
+**Description**  
+Saves player progress, high scores, and settings (audio levels, control bindings).  
+
+**Requirements**  
+- File I/O or engine persistence API  
+
+**Provided by Engine**  
+No (custom script).  
+
+**Comments**  
+Optional but useful for retaining progress and scores.  
+
 
 
