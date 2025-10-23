@@ -356,4 +356,6 @@ No (custom script).
 **Comments**  
 Coordinates with the Canvas and GUI Labels to display and manage the pause menu interface.  
 
+<img width="626" height="409" alt="Screen Shot 2025-10-22 at 11 10 41 PM" src="https://github.com/user-attachments/assets/1d232c0f-4ec2-4d1e-ae40-4cc6d1fbe901" />
+
 
