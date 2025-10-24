@@ -12,7 +12,8 @@
 ---
 
 ## Game Object / Component Diagrams
-<img width="2500" height="1432" alt="552 3D Game Object_Component Diagram (1)" src="https://github.com/user-attachments/assets/7d650cc2-b735-4253-9d6a-588c7e929930" />
+![552 3D Game Object_Component Diagram](https://github.com/user-attachments/assets/53171945-0d64-446e-bc6c-bef7ed4c9beb)
+
 
 
 
