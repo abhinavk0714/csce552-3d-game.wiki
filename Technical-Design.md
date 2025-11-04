@@ -1,7 +1,7 @@
 ## Game Engine, Platform, Other Software
 - **Engine**: Godot  
 - **Platform**: PC  (Windows 10+)
-- **Other Tools**: Blender (for modeling and rigging), Audacity (for audio editing), Krita or Photoshop (for textures and UI assets).  
+- **Other Tools**: Blender (for modeling and rigging), Audacity (for audio editing), UltraBox (for music making), Krita or Photoshop (for textures and UI assets).  
 
 ---
 
